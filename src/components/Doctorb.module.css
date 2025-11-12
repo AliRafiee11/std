@@ -1,0 +1,65 @@
+.card {
+  background-image: radial-gradient(
+    circle,
+    #ffffff,
+    #f9f9f9,
+    #f3f3f3,
+    #eeeeee,
+    #e8e8e8,
+    #e0dfe7,
+    #d7d7e7,
+    #cdcfe7,
+    #b7c4ee,
+    #9abaf4,
+    #70b2fa,
+    #00abff
+  );
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 500px;
+   margin-top: 50px;
+  margin-bottom: 20px;
+  margin-right: 30px;
+  margin-left: 30px;
+  border-radius: 12px;
+  box-shadow: 3px 3px 15px rgb(74, 74, 74), -3px -3px 15px rgb(58, 58, 58);
+}
+
+.img {
+  margin-bottom: 112px;
+  display: block;
+}
+
+.imgb {
+  display: none;
+  transform: rotateZ(80deg);
+}
+
+.left1 {
+  margin-top: 340px;
+  margin-right: -180px;
+  transform: rotateZ(-20deg);
+}
+
+.right1 {
+  margin-top: 345px;
+  margin-left: -180px;
+  transform: rotateZ(20deg);
+  z-index: 1;
+}
+
+.left2 {
+  margin-top: 345px;
+  margin-right: -120px;
+  transform: rotateZ(-20deg);
+}
+
+.right2 {
+  margin-top: 340px;
+  margin-left: -120px;
+  transform: rotateZ(20deg);
+  z-index: 2;
+}
+
+ 

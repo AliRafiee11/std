@@ -1,0 +1,66 @@
+.hsv {
+  display: flex;
+  justify-content: space-between;
+  margin: 100px;
+  margin-top: -150px;
+}
+
+.hsvText {
+  text-align: center;
+  flex-direction: column;
+  margin-left: 260px;
+  font-size: 1.2rem;
+  background: rgba(255, 255, 255, 0);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(6.2px);
+  -webkit-backdrop-filter: blur(6.2px);
+  height: 350px;
+}
+
+.hsvText h3 {
+  margin-top: 20px;
+  font-size: 2rem;
+  font-family: Arial, Helvetica, sans-serif;
+  color: rgb(255, 0, 0);
+}
+
+.hsvText span {
+  color: rgb(216, 14, 14);
+  font-weight: 700;
+  font-size: 1.3rem;
+}
+
+.hsvText p {
+  width: 320px;
+  text-align: start;
+  margin-right: 10px;
+}
+
+.virus {
+  margin-right: 130px;
+  margin-top: 40px;
+}
+
+.hsv hr {
+  margin-right: 10px;
+  margin-left: 10px;
+  border-radius: 5px;
+
+  margin-top: 20px;
+  margin-right: 13px;
+  height: 6px;
+  background-color: white;
+}
+
+@media (max-width: 768px) {
+  .virus {
+    display: none;
+  }
+
+  .hsvText {
+    /* margin-left: -120px; */
+    margin-top: 200px;
+    margin-left: 0;
+  }
+}

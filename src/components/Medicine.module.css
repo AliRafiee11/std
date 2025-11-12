@@ -1,0 +1,75 @@
+.medicine {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 100px;
+  margin-top: 50px;
+}
+
+.medicineText {
+  text-align: center;
+  flex-direction: column;
+  margin-right: 130px;
+  margin-left: 100px; 
+  font-size: 1.2rem;
+  background: rgba(255, 255, 255, 0);
+  border-radius: 16px;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(6.2px);
+  -webkit-backdrop-filter: blur(6.2px);
+  height: 500px;
+}
+
+.medicineText h3 {
+  margin-top: 20px;
+  font-size: 2rem;
+  font-family:Arial, Helvetica, sans-serif;
+  color: rgb(0, 255, 98);
+}
+
+.medicineText span {
+  color: rgb(216, 14, 14);
+  font-weight: 700;
+}
+
+.medicineText p {
+  width: 320px;
+  text-align: start;
+  margin-right: 5px;
+}
+
+.medicineImg {
+  position: relative;
+   margin-top: 100px;
+   margin-left: 200px;
+  /* width: 400px;
+  height: 317px; */
+}
+
+.medicine hr {
+  margin-right: 10px;
+  margin-left: 10px;
+  border-radius: 5px;
+  margin-top: 20px;
+  margin-right: 13px;
+  height: 6px;
+  background-color: white;
+}
+
+@media (max-width: 760px) {
+  .medicine {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .medicineText{
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .medicineImg {
+    margin-left: 0;
+  }
+}
